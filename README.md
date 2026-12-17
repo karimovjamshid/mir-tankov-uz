@@ -1,5 +1,11 @@
 # Mir Tankov — özbekça mod
 
+**Mir Tankov o'zbekcha / World of Tanks o'zbekcha** — o'yinni o'zbek tiliga tarjima qiluvchi mod: o'zbekcha matnlar va o'zbekcha ekipaj ovozi. Bepul yuklab olish.
+
+**Мир танков ўзбекча** — ўйинни ўзбек тилига таржима қилувчи мод: ўзбекча матнлар ва ўзбекча экипаж овози.
+
+**Uzbek language mod for Mir Tankov (World of Tanks, Lesta client):** Uzbek interface translation and Uzbek crew voice. Free download.
+
 «Mir Tankov» öyini uçun özbekça (yangi lotin alifbosi) tarjima va özbekça ekipaj ovozi.
 
 - **uz_localization** — öyin matnlari özbekça, angarda **UZ** sozlamalar paneli.
